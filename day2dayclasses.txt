@@ -1,0 +1,84 @@
+9-11-26
+-----------------------------
+1. simplealert.spec.ts
+2. alertwithok.spec.ts
+3. alertwithcancel.spec.ts
+4. confirmationalert_ok.spec.ts
+5. confirmationalert_cancel.spec.ts
+
+
+9-12-26
+------------------------------
+1. frames1demo.spec.ts
+2. frame2demo.spec.ts
+3. nestingofframesdemo.spec.ts
+
+10-12-26
+--------------------------------
+1. Single Tab Handling
+2. Handling Single Window
+3. Multi Tab Handling
+
+11-12-26
+---------------------------------
+1. Drag and Drop Demo1
+2. Drag and Drop Demo2
+3. Downloading a file Demo1
+4. Downloading a file Demo2
+5. Upload file Demo1
+
+16-12-26
+---------------------------------------------
+1. Hard Assertion
+2. Soft Assertion
+3. Generic and Locator Assertions
+4. Annotations (.fixme, .slow, .skip, .fail)
+5. Tags (Sanity, Smoke, Regression)
+
+12-12-26
+------------------------------------------
+1. Fixtures (custom and built-in)
+--------------
+Fixture: build in Fixtures Vs Custom Fixtures
+> A reusable unit of setup and teardown code that playwright injects into a test by matching parameter name - runs before the test, hands off ready use object via use() then cleanup automatically after 
+> Fixture is a kind of a function in the playwright that can create a precondition for your test or make a tear down for your tests
+> Fixture is a block code that runs before test and after test
+> Its behavior is very similar to the before hook or after hook
+> Fixture has key and value pair
+> In playwright can create a dependency between fixture
+> One fixture can call another fixture
+> Don't use fixtures in Page Objects
+
+Playwright Test is based on the concept of test fixtures. Test fixtures are used to establish the environment for each test, giving the test everything it needs and nothing else. Test fixtures are isolated between tests. With fixtures, you can group tests based on their meaning, instead of their common setup.
+
+19-12-26
+---------------
+1. hooks_demo3.spec.ts
+2. Test Data (Reading from Json, .CSV & Excel)
+
+22-12-26
+--------------------------
+1. Page Object Model (POM)
+
+Basic x path syntax:
+//tagname[@attribute=’value’]
+Ex: //input[@id=’abcd’]
+
+//tagname[@attribute=’value’]
+Ex: //input[@name=’abcd’]
+
+//tagname[@attribute=’value’]
+Ex: //input[@class=’abcd’]
+
+23-12-26
+-----------------------------
+1. Page Object Model - 2 
+Instead of writing locators and actions directly inside every test case(spec.ts), we create a separate class(.ts) for each application page and 
+store its locators and reusable methods inside that class(.ts).
+
+2. Access specifies (public, private, protected)
+3. Parallel Execution
+---------------------
+need to change the settings ==>(playwright.config.ts)
+fully parallel = true
+workers = 4(default)
